@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#7D0F24" />
+  <meta name="description" content="Tulip the magic of art — ورد يدوم… وذكرى لا تذبل. باقات كروشيه وساتان وأطقم هدايا مصنوعة يدوياً بحب في الأردن." />
+  <title>Tulip the magic of art | Handmade Blooms</title>
+  <link rel="icon" type="image/jpeg" href="./assets/tulip-logo.jpg" />
+  <link rel="apple-touch-icon" href="./assets/tulip-logo.jpg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="brand-mark" data-view="home" aria-label="الرئيسية">
+        <img class="brand-logo" src="./assets/tulip-logo.jpg" alt="شعار Tulip" />
+        <span class="brand-titles">
+          <span class="brand-name">Tulip the magic of art</span>
+          <span class="brand-sub">Handmade Blooms • العقبة، الأردن</span>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-btn active" data-view="home">الرئيسية</button>
+        <button class="nav-btn" data-view="gallery">معرض الصور</button>
+        <button class="nav-btn" data-view="custom">طلب مخصص</button>
+        <button class="nav-btn" data-view="studio">إدارة المتجر</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-pill" id="openCartBtn" aria-label="سلة الطلبات">
+          <span>السلة</span>
+          <span aria-hidden="true">🛍️</span>
+          <span class="cart-badge hidden" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ================= HOME VIEW ================= -->
+    <section class="view-section active" id="view-home">
+      <div class="hero-wrap">
+        <div class="hero-card">
+          <img class="hero-cover-img" src="./assets/tulip-cover.jpg" alt="غلاف Tulip Handmade Blooms" />
+          <div class="hero-body">
+            <div class="hero-profile-row">
+              <img class="hero-avatar" src="./assets/tulip-logo.jpg" alt="شعار Tulip the magic of art" />
+              <div>
+                <h1 class="hero-title">Tulip the magic of art</h1>
+                <p class="hero-tagline">ورد يدوم… وذكرى لا تذبل 🌷</p>
+                <div class="hero-meta">
+                  <span class="meta-chip">📍 العقبة / الأردن</span>
+                  <span class="meta-chip">🧶 Handmade Blooms</span>
+                  <span class="meta-chip">📩 الطلب عبر الرسائل</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-cta-group">
+              <button class="btn btn-primary" data-view="custom">صمّمي باقتك ✨</button>
+              <a class="btn btn-soft" href="https://web.facebook.com/profile.php?id=61594283265475&locale=ar_AR" target="_blank" rel="noopener noreferrer">صفحة فيسبوك ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Highlights -->
+      <div class="values-strip">
+        <div class="value-card">
+          <div class="value-icon">🧶</div>
+          <div>
+            <h4>شغل يدوي متقن</h4>
+            <p>كل وردة تُحاك وتُلف بحب وتفاصيل دقيقة</p>
+          </div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🌷</div>
+          <div>
+            <h4>ورد لا يذبل</h4>
+            <p>هدية تبقى ذكرى جميلة لسنوات طويلة</p>
+          </div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🎀</div>
+          <div>
+            <h4>تغليف أنيق ومخصص</h4>
+            <p>ألوان وشرائط وفراشات حسب ذوقك</p>
+          </div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🚚</div>
+          <div>
+            <h4>توصيل داخل الأردن</h4>
+            <p>من العقبة إلى جميع المحافظات</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Section -->
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">أعمالنا من الصفحة</h2>
+          <p class="section-subtitle">جميع الصور المعروضة حقيقية من أعمال <span class="en-serif">Tulip the magic of art</span></p>
+        </div>
+        <button class="btn btn-outline btn-sm" data-view="gallery">عرض كل الصور (10)</button>
+      </div>
+
+      <div class="filter-bar" id="homeFilters">
+        <button class="filter-pill active" data-cat="all">الكل</button>
+        <button class="filter-pill" data-cat="sets">أطقم هدايا</button>
+        <button class="filter-pill" data-cat="crochet">باقات كروشيه</button>
+        <button class="filter-pill" data-cat="satin">ورد ساتان</button>
+        <button class="filter-pill" data-cat="home">كوسترات وأكواب</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <!-- Soft Promo Banner -->
+      <div class="panel" style="background: linear-gradient(135deg, #F9EFEC, #F0DAD5); text-align: center; padding: 28px 20px;">
+        <h3 style="color: var(--burgundy); font-size: 1.35rem; margin-bottom: 6px;">لديكِ فكرة لون أو مناسبة خاصة؟</h3>
+        <p style="color: var(--muted); max-width: 560px; margin: 0 auto 16px;">
+          اختاري نوع الباقة والألوان المفضلة وعبارة بطاقة الإهداء، وسنجهّز لكِ رسالة طلب مرتّبة جاهزة للإرسال مباشرةً عبر رسائل صفحة فيسبوك أو واتساب.
+        </p>
+        <button class="btn btn-primary" data-view="custom">ابدئي طلبك المخصص 💌</button>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY VIEW ================= -->
+    <section class="view-section" id="view-gallery">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">معرض صور الأعمال</h2>
+          <p class="section-subtitle">اضغطي على أي صورة لتكبيرها واستعراض التفاصيل</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="galleryFilters">
+        <button class="filter-pill active" data-gcat="all">كل الصور</button>
+        <button class="filter-pill" data-gcat="blue">التوليب الأزرق وطقم الكوب</button>
+        <button class="filter-pill" data-gcat="burgundy">الباقة العنابية والوردية</button>
+        <button class="filter-pill" data-gcat="satin">ورد الساتان الوردي</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- ================= CUSTOM ORDER VIEW ================= -->
+    <section class="view-section" id="view-custom">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">صمّمي طلبك المخصص</h2>
+          <p class="section-subtitle">اختاري التفاصيل لتوليد رسالة طلب جاهزة وإرسالها لنا فوراً</p>
+        </div>
+      </div>
+
+      <div class="custom-grid">
+        <div class="panel">
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="coType">نوع الهدية / المنتج</label>
+              <select id="coType">
+                <option value="باقة كروشيه (ورد وتوليب)">باقة كروشيه (ورد وتوليب)</option>
+                <option value="طقم التوليب الأزرق مع الكوب والكوستر">طقم التوليب الأزرق مع الكوب والكوستر</option>
+                <option value="باقة ورد ساتان مع فراشة ذهبية">باقة ورد ساتان مع فراشة ذهبية</option>
+                <option value="طقم كوب وكوستر كروشيه فقط">طقم كوب وكوستر كروشيه فقط</option>
+                <option value="بوكس هدية مخصص (صوف وجبس)">بوكس هدية مخصص (صوف وجبس)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="coOccasion">المناسبة</label>
+              <select id="coOccasion">
+                <option value="هدية مميزة / مفاجأة">هدية مميزة / مفاجأة</option>
+                <option value="تخرج">تخرج 🎓</option>
+                <option value="عيد ميلاد">عيد ميلاد 🎂</option>
+                <option value="خطوبة / زواج">خطوبة / زواج 💍</option>
+                <option value="هدية صباح / قهوة">هدية صباح / قهوة ☕</option>
+                <option value="شكر وتقدير">شكر وتقدير 🌷</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="coSize">الحجم / عدد الوردات</label>
+              <select id="coSize">
+                <option value="صغير / ميني (2-3 وردات)">صغير / ميني (2–3 وردات)</option>
+                <option value="وسط (5-7 وردات)">وسط (5–7 وردات)</option>
+                <option value="كبير / فاخر (10+ وردات)">كبير / فاخر (10+ وردات)</option>
+                <option value="باقة ساتان كاملة (19-21 وردة)">باقة ساتان كاملة (19–21 وردة)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="coCity">المحافظة في الأردن</label>
+              <select id="coCity">
+                <option value="العقبة">العقبة</option>
+                <option value="عمّان">عمّان</option>
+                <option value="إربد">إربد</option>
+                <option value="الزرقاء">الزرقاء</option>
+                <option value="مادبا">مادبا</option>
+                <option value="السلط">السلط</option>
+                <option value="الكرك">الكرك</option>
+                <option value="محافظة أخرى">محافظة أخرى</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top: 16px;">
+            <label>الألوان المفضلة (يمكنكِ اختيار أكثر من لون)</label>
+            <div class="swatches" id="coColors">
+              <button type="button" class="swatch-btn selected" data-color="عنابي">
+                <span class="swatch-dot" style="background:#7D0F24;"></span> عنابي
+              </button>
+              <button type="button" class="swatch-btn selected" data-color="وردي ناعم">
+                <span class="swatch-dot" style="background:#F2B6C1;"></span> وردي ناعم
+              </button>
+              <button type="button" class="swatch-btn" data-color="أبيض عاجي">
+                <span class="swatch-dot" style="background:#F7F3EC;"></span> أبيض عاجي
+              </button>
+              <button type="button" class="swatch-btn" data-color="أزرق ملكي">
+                <span class="swatch-dot" style="background:#1F45D1;"></span> أزرق ملكي
+              </button>
+              <button type="button" class="swatch-btn" data-color="أزرق سماوي">
+                <span class="swatch-dot" style="background:#8EB8E5;"></span> أزرق سماوي
+              </button>
+              <button type="button" class="swatch-btn" data-color="أصفر دافئ">
+                <span class="swatch-dot" style="background:#F5D547;"></span> أصفر دافئ
+              </button>
+            </div>
+          </div>
+
+          <div class="form-grid cols-2" style="margin-top: 16px;">
+            <div class="field">
+              <label for="coName">الاسم</label>
+              <input type="text" id="coName" placeholder="اسمك الكريم" />
+            </div>
+            <div class="field">
+              <label for="coPhone">رقم الهاتف (اختياري)</label>
+              <input type="tel" id="coPhone" placeholder="07XXXXXXXX" />
+            </div>
+          </div>
+
+          <div class="field" style="margin-top: 14px;">
+            <label for="coWrap">إضافات التغليف</label>
+            <input type="text" id="coWrap" placeholder="مثلاً: ورق أسود وأبيض بحواف ذهبية، فراشة ذهبية، شريط عنابي..." />
+          </div>
+
+          <div class="field" style="margin-top: 14px;">
+            <label for="coCard">عبارة بطاقة الإهداء (اختياري)</label>
+            <textarea id="coCard" rows="2" placeholder="اكتبي العبارة التي ترغبين بكتابتها مع الهدية..."></textarea>
+          </div>
+        </div>
+
+        <!-- Live Message Preview -->
+        <div class="panel">
+          <h3 style="color: var(--burgundy); margin-bottom: 4px;">ملخص رسالة الطلب</h3>
+          <p style="font-size: 0.84rem; color: var(--muted);">تتحدّث الرسالة تلقائياً مع كل اختيار</p>
+          <div class="preview-box" id="customPreview"></div>
+
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <button class="btn btn-primary" id="saveCustomOrderBtn">حفظ الطلب ونسخ الرسالة 📋</button>
+            <button class="btn btn-soft" id="sendCustomWaBtn">إرسال عبر واتساب 💬</button>
+            <a class="btn btn-outline" href="https://web.facebook.com/profile.php?id=61594283265475&locale=ar_AR" target="_blank" rel="noopener noreferrer">فتح صفحة فيسبوك لإرسال DM ↗</a>
+          </div>
+          <p id="waHint" style="font-size: 0.78rem; color: var(--muted); margin-top: 10px; text-align: center;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OWNER STUDIO VIEW ================= -->
+    <section class="view-section" id="view-studio">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">لوحة إدارة متجر Tulip</h2>
+          <p class="section-subtitle">أداة خاصة بكِ لضبط الأسعار وإضافة المنتجات وحساب أرباحك — تُحفظ البيانات محلياً على جهازك</p>
+        </div>
+      </div>
+
+      <div class="studio-tabs">
+        <button class="studio-tab active" data-stab="products">المنتجات والأسعار</button>
+        <button class="studio-tab" data-stab="calc">حاسبة التسعير</button>
+        <button class="studio-tab" data-stab="orders">سجل الطلبات</button>
+        <button class="studio-tab" data-stab="settings">إعدادات التواصل</button>
+      </div>
+
+      <!-- Studio: Products & Prices -->
+      <div class="studio-pane active" id="stab-products">
+        <div class="panel">
+          <h3 style="color: var(--burgundy); margin-bottom: 12px;">تعديل أسعار المنتجات المعروضة</h3>
+          <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 14px;">
+            لأن الصفحة على فيسبوك لا تعرض أسعاراً علنية، تظهر المنتجات حالياً بعبارة <strong>«السعر عند الطلب»</strong>. أدخلي السعر بالدينار الأردني هنا ليظهر للعميلات فوراً في المتجر والسلة.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>الصورة</th>
+                  <th>المنتج</th>
+                  <th>القسم</th>
+                  <th>السعر (د.أ)</th>
+                  <th>إجراء</th>
+                </tr>
+              </thead>
+              <tbody id="studioProductsTable"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3 style="color: var(--burgundy); margin-bottom: 14px;">إضافة منتج جديد</h3>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="npTitle">اسم المنتج</label>
+              <input type="text" id="npTitle" placeholder="مثلاً: باقة توليب لافندر" />
+            </div>
+            <div class="field">
+              <label for="npCat">القسم</label>
+              <select id="npCat">
+                <option value="crochet">باقات كروشيه</option>
+                <option value="satin">ورد ساتان</option>
+                <option value="sets">أطقم هدايا</option>
+                <option value="home">كوسترات وأكواب</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="npPrice">السعر (د.أ) — اختياري</label>
+              <input type="number" step="0.5" min="0" id="npPrice" placeholder="اتركيه فارغاً للطلب الخاص" />
+            </div>
+            <div class="field">
+              <label for="npImage">صورة المنتج (من جهازك)</label>
+              <input type="file" id="npImage" accept="image/*" />
+            </div>
+          </div>
+          <div class="field" style="margin-top: 12px;">
+            <label for="npDesc">وصف المنتج</label>
+            <textarea id="npDesc" rows="2" placeholder="اكتبي وصفاً لطيفاً للمنتج وتفاصيله..."></textarea>
+          </div>
+          <div style="margin-top: 14px;">
+            <button class="btn btn-primary" id="addProductBtn">إضافة المنتج للمتجر ✨</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Studio: Pricing Calculator -->
+      <div class="studio-pane" id="stab-calc">
+        <div class="custom-grid">
+          <div class="panel">
+            <h3 style="color: var(--burgundy); margin-bottom: 14px;">حاسبة التسعير العادل (بالدينار الأردني)</h3>
+            <div class="form-grid cols-2">
+              <div class="field">
+                <label for="cYarn">تكلفة الخيوط / الساتان (د.أ)</label>
+                <input type="number" id="cYarn" value="2.5" step="0.25" min="0" />
+              </div>
+              <div class="field">
+                <label for="cWrap">تكلفة التغليف والشرائط (د.أ)</label>
+                <input type="number" id="cWrap" value="1.5" step="0.25" min="0" />
+              </div>
+              <div class="field">
+                <label for="cHours">عدد ساعات العمل</label>
+                <input type="number" id="cHours" value="2" step="0.5" min="0" />
+              </div>
+              <div class="field">
+                <label for="cRate">قيمة ساعة عملك (د.أ)</label>
+                <input type="number" id="cRate" value="2" step="0.25" min="0" />
+              </div>
+              <div class="field">
+                <label for="cExtra">مصاريف إضافية (فراشة، بطاقة...)</label>
+                <input type="number" id="cExtra" value="0.5" step="0.25" min="0" />
+              </div>
+              <div class="field">
+                <label for="cMargin">نسبة الربح المطلوبة (%)</label>
+                <input type="number" id="cMargin" value="35" step="5" min="0" max="200" />
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" style="padding: 16px;">
+            <div class="calc-result">
+              <div style="opacity: 0.9; font-size: 0.9rem;">سعر البيع المقترح</div>
+              <div class="big" id="cSellPrice">0.00 د.أ</div>
+              <div style="font-size: 0.86rem; opacity: 0.92;">صافي الربح (فوق أجرة وقتك): <strong id="cProfit">0.00 د.أ</strong></div>
+              <div class="calc-breakdown">
+                <div>مواد ومصاريف<br /><strong id="cMaterials">0.00 د.أ</strong></div>
+                <div>أجرة وقتك<br /><strong id="cLabor">0.00 د.أ</strong></div>
+                <div>التكلفة الكاملة<br /><strong id="cTotalCost">0.00 د.أ</strong></div>
+              </div>
+            </div>
+            <p style="font-size: 0.82rem; color: var(--muted); margin-top: 12px; text-align: center;">
+              تذكير: وقتك ومجهودك جزء أساسي من التكلفة، والربح يأتي فوق أجرة عملك لضمان استمرارية المشروع ونموّه.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Studio: Orders -->
+      <div class="studio-pane" id="stab-orders">
+        <div class="panel">
+          <h3 style="color: var(--burgundy); margin-bottom: 12px;">سجل الطلبات المحفوظة</h3>
+          <div id="ordersList"></div>
+        </div>
+      </div>
+
+      <!-- Studio: Contact Settings -->
+      <div class="studio-pane" id="stab-settings">
+        <div class="panel">
+          <h3 style="color: var(--burgundy); margin-bottom: 14px;">بيانات التواصل والتوصيل</h3>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="sWhatsapp">رقم الواتساب (بالرمز الدولي بدون +)</label>
+              <input type="text" id="sWhatsapp" placeholder="مثال: 962791234567" />
+            </div>
+            <div class="field">
+              <label for="sInstagram">حساب Instagram (اختياري)</label>
+              <input type="text" id="sInstagram" placeholder="مثال: @tulip.handmade.jo" />
+            </div>
+            <div class="field">
+              <label for="sDeliveryAqaba">رسوم التوصيل داخل العقبة (د.أ)</label>
+              <input type="number" step="0.5" min="0" id="sDeliveryAqaba" placeholder="مثلاً: 2" />
+            </div>
+            <div class="field">
+              <label for="sDeliveryOther">رسوم التوصيل لباقي المحافظات (د.أ)</label>
+              <input type="number" step="0.5" min="0" id="sDeliveryOther" placeholder="مثلاً: 3" />
+            </div>
+          </div>
+          <div style="margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap;">
+            <button class="btn btn-primary" id="saveSettingsBtn">حفظ الإعدادات</button>
+            <button class="btn btn-outline" id="resetDataBtn">استعادة البيانات الافتراضية</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <img class="footer-logo" src="./assets/tulip-logo.jpg" alt="Tulip" />
+      <div class="en-serif" style="font-size: 1.2rem; font-weight: 700; color: var(--burgundy);">Tulip the magic of art</div>
+      <p style="font-size: 0.9rem; color: var(--ink); margin: 4px 0 12px;">ورد يدوم… وذكرى لا تذبل 🌷 • العقبة، الأردن</p>
+      <a class="btn btn-soft btn-sm" href="https://web.facebook.com/profile.php?id=61594283265475&locale=ar_AR" target="_blank" rel="noopener noreferrer">زيارة صفحتنا على فيسبوك</a>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="التنقل السفلي">
+    <button class="bnav-btn active" data-view="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5.5v-6h-5v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+      <span>الرئيسية</span>
+    </button>
+    <button class="bnav-btn" data-view="gallery">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      <span>المعرض</span>
+    </button>
+    <button class="bnav-btn" data-view="custom">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+      <span>طلب مخصص</span>
+    </button>
+    <button class="bnav-btn" data-view="studio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      <span>الإدارة</span>
+    </button>
+  </nav>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeProductModal" aria-label="إغلاق">×</button>
+      <div class="pd-grid" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal">
+    <button class="modal-close" id="closeLightbox" aria-label="إغلاق">×</button>
+    <div style="text-align: center;">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="صورة العمل" />
+      <p id="lightboxCaption" style="color: #fff; margin-top: 12px; font-weight: 600;"></p>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3 style="color: var(--burgundy);">سلة الطلبات 🛍️</h3>
+        <button id="closeCartBtn" style="font-size: 1.5rem; font-weight: 700; color: var(--muted);">×</button>
+      </div>
+      <div class="drawer-body" id="cartBody"></div>
+      <div class="drawer-foot" id="cartFoot"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
